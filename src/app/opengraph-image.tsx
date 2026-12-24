@@ -65,16 +65,13 @@ export default function OpengraphImage() {
         {/* Top bar */}
         <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
-            <svg width="40" height="40" viewBox="0 0 28 28">
-              <path
-                d="M5 22V6l18 16V6"
-                fill="none"
-                stroke="#5b9dff"
-                strokeWidth="2.6"
-                strokeLinecap="square"
-              />
-              <circle cx="5" cy="22" r="2" fill="#b8f23d" />
-              <circle cx="23" cy="6" r="2" fill="#7ef0ff" />
+            <svg width="40" height="40" viewBox="0 0 512 512">
+              <path d="M214 204A75 75 0 1 0 117 315" fill="none" stroke="#b8f23d" strokeWidth="45" strokeLinecap="round" />
+              <path d="M295 313A75 75 0 1 0 416 225" fill="none" stroke="#b8f23d" strokeWidth="45" strokeLinecap="round" />
+              <path d="M130 382L352 160" fill="none" stroke="#04060a" strokeWidth="72" strokeLinecap="round" />
+              <path d="M436 76L384 192L320 128Z" fill="#04060a" stroke="#04060a" strokeWidth="26" strokeLinejoin="round" />
+              <path d="M130 382L352 160" fill="none" stroke="#5b9dff" strokeWidth="44" strokeLinecap="round" />
+              <path d="M436 76L384 192L320 128Z" fill="#d6ff7a" />
             </svg>
             <div style={{ fontSize: 26, fontWeight: 600, letterSpacing: '-0.02em' }}>
               NxtGenIT

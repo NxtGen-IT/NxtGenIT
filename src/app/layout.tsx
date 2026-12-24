@@ -87,10 +87,9 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
   category: 'technology',
-  icons: {
-    icon: [{ url: '/icon.svg', type: 'image/svg+xml' }],
-    apple: [{ url: '/icon.svg' }],
-  },
+  // Icons come from the src/app/icon.svg and src/app/apple-icon.png file
+  // conventions. An explicit `icons` metadata block would override them and
+  // emit root-relative URLs that drop the /NxtGenIT basePath (favicon 404s).
   formatDetection: { telephone: false },
 };
 
@@ -127,7 +126,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   };
 
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    // `suppressHydrationWarning`: the ngit-boot script below adds `js` and
+    // `reduce-motion` to this element's class list before hydration, which
+    // otherwise logs an attribute mismatch.
+    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`} suppressHydrationWarning>
       <body>
         {/*
           Runs before paint. Two jobs:

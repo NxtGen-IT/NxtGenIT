@@ -41,7 +41,7 @@ jobs:
           # The origin is baked into canonical URLs, og:url, robots.txt and
           # sitemap.xml at build time. Overridden here so the deployed metadata
           # points at the live Pages URL rather than the placeholder domain.
-          NEXT_PUBLIC_SITE_URL: https://pradyu12.github.io/NxtGenIT
+          NEXT_PUBLIC_SITE_URL: https://nxtgen-it.github.io/NxtGenIT
           # Project sites are served from a subpath; every internal URL and asset
           # request is prefixed with this.
           NEXT_PUBLIC_BASE_PATH: /NxtGenIT

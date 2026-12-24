@@ -5,12 +5,12 @@ export type SiteConfig = {
   description: string;
   /**
    * Full canonical origin *including* the deploy subpath, no trailing slash —
-   * e.g. `https://pradyu12.github.io/NxtGenIT`. Used for canonical URLs, OG and
+   * e.g. `https://nxtgen-it.github.io/NxtGenIT`. Used for canonical URLs, OG and
    * sitemap.
    */
   url: string;
   /**
-   * Scheme and host only, with no subpath — e.g. `https://pradyu12.github.io`.
+   * Scheme and host only, with no subpath — e.g. `https://nxtgen-it.github.io`.
    *
    * This is what `metadataBase` must be set to. Next already prefixes generated
    * metadata image routes with `basePath`, so a `metadataBase` that includes the
@@ -41,7 +41,7 @@ export const site: SiteConfig = {
     'NxtGenIT is a technology studio building modern web experiences, scalable software and ambitious digital products.',
   url,
   origin,
-  email: 'pradyus@zohomail.in',
+  email: 'pradyumna@nxtgenit.co.in',
   location: 'Remote · Worldwide',
   footerServices: ['Web Development', 'Software', 'Products'],
   social: [
